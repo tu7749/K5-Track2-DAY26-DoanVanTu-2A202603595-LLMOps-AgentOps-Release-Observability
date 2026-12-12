@@ -59,5 +59,34 @@ def decide(baseline: dict, candidate: dict, policy: dict) -> dict:
     Lưu ý: "score_drop" so với baseline chứ không so với một ngưỡng tuyệt đối, để bắt được trường hợp
     "tụt vài điểm nhưng vẫn trên ngưỡng" (slide §3, eval gate trong thực tế).
     """
-    # TODO CP3: hoàn thành hàm này. Dùng hàm check() ở trên để tạo từng check.
-    raise NotImplementedError("TODO CP3: decide")
+    reasons = []
+    checks = []
+    result = {"policy_version": policy["policy_version"], "checks": checks, "reasons": reasons}
+    for side, metrics in (("baseline", baseline), ("candidate", candidate)):
+        for key in REQUIRED_METRICS:
+            if metrics.get(key) is None:
+                reasons.append(f"{side} thiếu {key}")
+        for key in ("n", "judge_coverage"):
+            minimum = policy["min_samples" if key == "n" else "min_judge_coverage"]
+            if metrics.get(key) is not None and metrics[key] < minimum:
+                reasons.append(f"{side}.{key} = {metrics[key]} < {minimum}")
+    for key in ("p95_latency_ms", "cost_per_item_usd"):
+        if baseline.get(key) is not None and baseline[key] <= 0:
+            reasons.append(f"baseline.{key} phải dương để tính tỉ lệ")
+    if reasons:
+        return {**result, "decision": "INCONCLUSIVE"}
+
+    absolute, relative = policy["absolute"], policy["relative"]
+    checks.extend([
+        check("json_valid_rate", candidate["json_valid_rate"], ">=", absolute["json_valid_rate_min"]),
+        check("tool_error_rate", candidate["tool_error_rate"], "<=", absolute["tool_error_rate_max"]),
+        check("score_drop", baseline["score"] - candidate["score"], "<=", relative["score_drop_max"]),
+        check("p95_latency_ratio", candidate["p95_latency_ms"] / baseline["p95_latency_ms"],
+              "<=", relative["p95_latency_ratio_max"]),
+        check("cost_ratio", candidate["cost_per_item_usd"] / baseline["cost_per_item_usd"],
+              "<=", relative["cost_ratio_max"]),
+    ])
+    for item in checks:
+        if not item["ok"]:
+            reasons.append(f"{item['name']} = {item['value']:.6g}, yêu cầu {item['op']} {item['threshold']}")
+    return {**result, "decision": "FAIL" if reasons else "PASS"}

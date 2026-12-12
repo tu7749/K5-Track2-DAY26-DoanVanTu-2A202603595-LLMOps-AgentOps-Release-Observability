@@ -1,0 +1,18 @@
+Langfuse client is authenticated and ready!
+
+=== Part 1: Google ADK + Langfuse ===
+
+--- Example 1: Hello world agent with a tool call ---
+Hello Langfuse 👋
+
+--- Example 2: Named and filterable traces ---
+Hello Langfuse 👋
+
+--- Example 3: Multi-agent pipeline with Workflow ---
+[researcher] - Langfuse is a platform designed for managing and analyzing language models, providing tools to improve the performance and usability of these models in applications like chatbots and virtual assistants.
+- It offers features such as project management for language model development, monitoring performance metrics, and facilitating collaboration among teams working on language-based projects.
+[writer] Langfuse is a friendly platform that helps teams manage and enhance language models for applications like chatbots, offering tools for project management, performance monitoring, and collaboration to boost model usability and effectiveness.
+
+--- Example 4: Score traces with user feedback ---
+Hello Langfuse 👋
+Scored trace_id: c8c2bfba6fbd25c95468dc5cd888f58f
