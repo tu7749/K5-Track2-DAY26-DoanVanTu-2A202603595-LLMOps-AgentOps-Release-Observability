@@ -1,0 +1,17 @@
+Langfuse Cloud · GET /api/public/v2/observations
+T025  /  v1 → v2
+traceId  57c88d9caab803462d17456d121422d1
+traceName  triage:eval-main    tags  ['day26', 'eval-main', 'logix-mini']
+└─ triage  ·  GENERATION  input=180  output=63  total=243
+   version  v1-417e8368     level  DEFAULT    finish_reason  stop
+   input   {"ticket_id": "T025", "ticket": "\u0110\u01a1n LX581104 ghi sai s\u1ed1 nh\u00e0 n\u00ean shipper kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c, \u0111ang b\u1ecb gi\u1eef \u1edf b\u01b0u c\u1ee5c H\u1ea3i Ph\u00f2ng."}
+   output  {"category": "sai_dia_chi", "priority": "P1", "escalate": true, "summary": "[sai_dia_chi/P1] Đơn LX581104 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở "}
+   └─ lookup_order  ·  TOOL
+
+traceId  d4ca2ca9b74ea25303ea00ea519e096d
+traceName  triage:candidate    tags  ['day26', 'candidate', 'logix-mini']
+└─ triage  ·  GENERATION  input=268  output=63  total=331
+   version  cand-2a9b0785     level  DEFAULT    finish_reason  stop
+   input   {"ticket_id": "T025", "ticket": "\u0110\u01a1n LX581104 ghi sai s\u1ed1 nh\u00e0 n\u00ean shipper kh\u00f4ng t\u00ecm \u0111\u01b0\u1ee3c, \u0111ang b\u1ecb gi\u1eef \u1edf b\u01b0u c\u1ee5c H\u1ea3i Ph\u00f2ng."}
+   output  {"category": "sai_dia_chi", "priority": "P2", "escalate": false, "summary": "[sai_dia_chi/P2] Đơn LX581104 ghi sai số nhà nên shipper không tìm được, đang bị giữ ở "}
+   └─ lookup_order  ·  TOOL

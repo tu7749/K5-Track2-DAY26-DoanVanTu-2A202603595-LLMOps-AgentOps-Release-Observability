@@ -1,0 +1,5 @@
+v2.yaml sha256:2a9b0785885e61f5  vs  v3-hotfix.yaml sha256:ffe46f2ab1fad72e
+Trường pinned khác nhau: ['params']
+  params:
+    - {"temperature": 0.2, "max_tokens": 256}
+    + {"temperature": 0.2, "max_tokens": 40}

@@ -1,0 +1,18 @@
+OK eval-v1-417e8368.json 20
+OK eval-v1-limit10.json 10
+OK eval-v1-temp-1d133cb0.json 20
+OK eval-v2-peak.json 20
+OK eval-v3-hotfix-ffe46f2a.json 20
+OK rel-bacf24901f-baseline.json 20
+OK rel-bacf24901f-candidate.json 20
+OK rel-d514106ed1-baseline.json 20
+OK rel-d514106ed1-candidate.json 20
+OK rel-e76cc0d13c-baseline.json 20
+OK rel-e76cc0d13c-candidate.json 20
+OK rel-fb94ea7a31-baseline.json 20
+OK rel-fb94ea7a31-candidate.json 20
+OK rel-fb94ea7a31 paused
+OK rel-d514106ed1 promoted
+OK rel-bacf24901f blocked
+OK rel-e76cc0d13c override-promoted
+Verified 250 unique trace IDs in eval reports

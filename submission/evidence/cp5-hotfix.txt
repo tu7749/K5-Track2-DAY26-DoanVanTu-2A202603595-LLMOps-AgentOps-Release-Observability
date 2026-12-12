@@ -1,0 +1,17 @@
+Langfuse Cloud · GET /api/public/v2/observations
+v3-hotfix  /  cand-ffe46f2a
+traceId  98d5644df8ef2e2ba1cdf88087ff8be3
+traceName  triage:candidate    tags  ['day26', 'candidate', 'logix-mini']
+└─ triage  ·  GENERATION  input=274  output=40  total=314
+   version  cand-ffe46f2a     level  WARNING    finish_reason  length
+   input   {"ticket_id": "T001", "ticket": "T\u00f4i ch\u1edd \u0111\u01a1n LX730226 (b\u00ecnh hoa th\u1ee7y tinh) \u0111\u00e3 qu\u00e1 h\u1ea1n 2 ng\u00e0y, tra c\u1ee9u th\u00ec v\u1eabn '\u0111ang v\u1eadn chuy\u1ec3n' \u1edf kho Hu\u1ebf."}
+   output  {"category": "giao_tre", "priority": "P2", "escalate": false, "summary": "[giao_tre/P2] Tôi chờ đơn LX730226 (bình hoa t
+   └─ lookup_order  ·  TOOL
+
+traceId  29e2451ab1adc80ea976f3b535aa183e
+traceName  triage:candidate    tags  ['day26', 'candidate', 'logix-mini']
+└─ triage  ·  GENERATION  input=274  output=40  total=314
+   version  cand-ffe46f2a     level  WARNING    finish_reason  length
+   input   {"ticket_id": "T010", "ticket": "T\u00f4i ch\u1edd \u0111\u01a1n LX578985 (m\u00e0n h\u00ecnh 27 inch) \u0111\u00e3 qu\u00e1 h\u1ea1n 2 ng\u00e0y, tra c\u1ee9u th\u00ec v\u1eabn '\u0111ang v\u1eadn chuy\u1ec3n' \u1edf kho Vinh."}
+   output  {"category": "giao_tre", "priority": "P2", "escalate": true, "summary": "[giao_tre/P2] Tôi chờ đơn LX578985 (màn hình 27
+   └─ lookup_order  ·  TOOL

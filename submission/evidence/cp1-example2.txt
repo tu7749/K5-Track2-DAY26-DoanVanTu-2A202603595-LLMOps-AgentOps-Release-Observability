@@ -1,0 +1,10 @@
+Langfuse Cloud · GET /api/public/v2/observations
+Google ADK  /  Example 2
+traceId  1986ec3273eab799cebfea4d3f9399e4
+traceName  hello-agent-request    tags  ['google-adk', 'cookbook']
+metadata.example  named-trace
+└─ invocation [hello_app]  ·  CHAIN
+   └─ agent_run [hello_agent]  ·  AGENT
+      └─ call_llm  ·  GENERATION  input=63  output=11  total=74
+      └─ say_hello  ·  TOOL
+      └─ call_llm  ·  GENERATION  input=95  output=7  total=102

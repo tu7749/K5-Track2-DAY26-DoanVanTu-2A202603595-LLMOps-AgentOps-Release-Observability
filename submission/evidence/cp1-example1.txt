@@ -1,0 +1,9 @@
+Langfuse Cloud · GET /api/public/v2/observations
+Google ADK  /  Example 1
+traceId  16cf33e33989c414104b6bc10d6a1eaa
+traceName  invocation [hello_app]    tags  []
+└─ invocation [hello_app]  ·  CHAIN
+   └─ agent_run [hello_agent]  ·  AGENT
+      └─ call_llm  ·  GENERATION  input=63  output=11  total=74
+      └─ say_hello  ·  TOOL
+      └─ call_llm  ·  GENERATION  input=95  output=7  total=102

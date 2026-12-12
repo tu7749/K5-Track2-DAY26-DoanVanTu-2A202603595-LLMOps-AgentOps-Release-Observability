@@ -1,0 +1,37 @@
+Langfuse Cloud · GET /api/public/v2/observations
+version = v1-417e8368   /   sessionId = eval-main-5d421870
+T001   9e0972c2184913c05bb18bc2d8874665    DEFAULT
+T010   2a36e421d7c0955ad0da6bda2eca2e50    DEFAULT
+T011   1b9ece02d88df677a832b95915fa9c68    DEFAULT
+T022   8bb6fcbe230585d262d5707549de2e13    DEFAULT
+T025   57c88d9caab803462d17456d121422d1    DEFAULT
+T026   be8d00414d14b93a6b62796007408240    DEFAULT
+T030   6b1684ff998f178eeae87567a5aa8e31    DEFAULT
+T031   bf13997cba6469f66aceb205fd37760d    DEFAULT
+T032   fb83dfb6b510d6486c72b330fafdb117    DEFAULT
+T036   1ab42046682aab5bb3baf472f59174f4    DEFAULT
+T041   e09a957c61d6f6b8a22e5418d8c7c7b1    DEFAULT
+T043   866374b270efc9a03122b52f8f7d2f93    DEFAULT
+T044   2656428c3caafce70dc46ac97140bdcf    DEFAULT
+T047   b6a0ee78eedc429ec7aad4e801877eac    DEFAULT
+T048   f492dc3413e0323cd664be761c1f5523    DEFAULT
+T049   e281338d776f78540e83585635c80575    WARNING
+T050   b0caa2081f7319f68bb78c86f50208d8    DEFAULT
+T051   5001de4ae424a99bed90c68b328c972d    DEFAULT
+T053   57c81ba99205bfbcaadc53c4b540e2f2    DEFAULT
+T054   7506355e7483c13c2885ab84bee1f96c    DEFAULT
+
+traceId  8bb6fcbe230585d262d5707549de2e13
+traceName  triage:eval-main    tags  ['day26', 'eval-main', 'logix-mini']
+└─ triage  ·  GENERATION  input=172  output=57  total=229
+   version  v1-417e8368     level  DEFAULT    finish_reason  stop
+   input   {"ticket_id": "T022", "ticket": "Cho t\u00f4i h\u1ecfi LogiX c\u00f3 nh\u1eadn g\u1eedi h\u00e0ng \u0111i H\u00e0 N\u1ed9i v\u00e0o cu\u1ed1i tu\u1ea7n kh\u00f4ng?"}
+   output  {"category": "khac", "priority": "P2", "escalate": false, "summary": "[khac/P2] Cho tôi hỏi LogiX có nhận gửi hàng đi Hà Nội vào cuối tuần không?"}
+
+traceId  9e0972c2184913c05bb18bc2d8874665
+traceName  triage:eval-main    tags  ['day26', 'eval-main', 'logix-mini']
+└─ triage  ·  GENERATION  input=186  output=61  total=247
+   version  v1-417e8368     level  DEFAULT    finish_reason  stop
+   input   {"ticket_id": "T001", "ticket": "T\u00f4i ch\u1edd \u0111\u01a1n LX730226 (b\u00ecnh hoa th\u1ee7y tinh) \u0111\u00e3 qu\u00e1 h\u1ea1n 2 ng\u00e0y, tra c\u1ee9u th\u00ec v\u1eabn '\u0111ang v\u1eadn chuy\u1ec3n' \u1edf kho Hu\u1ebf."}
+   output  {"category": "giao_tre", "priority": "P2", "escalate": true, "summary": "[giao_tre/P2] Tôi chờ đơn LX730226 (bình hoa thủy tinh) đã quá hạn 2 ngày, tra cứu t"}
+   └─ lookup_order  ·  TOOL

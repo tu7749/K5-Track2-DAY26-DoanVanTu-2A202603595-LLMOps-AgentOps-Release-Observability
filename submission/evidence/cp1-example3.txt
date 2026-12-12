@@ -1,0 +1,10 @@
+Langfuse Cloud · GET /api/public/v2/observations
+Google ADK  /  Example 3
+traceId  946593d243d2354e6f34d54c3b431a5e
+traceName  research-pipeline    tags  ['google-adk', 'multi-agent']
+└─ invocation [hello_app]  ·  CHAIN
+   └─ invoke_workflow research_pipeline  ·  CHAIN
+      └─ agent_run [researcher]  ·  AGENT
+         └─ call_llm  ·  GENERATION  input=30  output=63  total=93
+      └─ agent_run [writer]  ·  AGENT
+         └─ call_llm  ·  GENERATION  input=147  output=39  total=186
